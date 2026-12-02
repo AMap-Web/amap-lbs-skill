@@ -4,3 +4,5 @@ config.json
 .env
 *.log
 .DS_Store
+/qwen-office/*.zip
+/qwen-office/**/__pycache__/

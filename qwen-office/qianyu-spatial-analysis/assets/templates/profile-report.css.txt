@@ -1,0 +1,36 @@
+.qy-profile-report{--profile-ink:#172b45;--profile-blue:#146bff;--profile-muted:#526782;color:var(--profile-ink)}
+.qy-profile-report h3{font-size:1.13rem;margin:25px 0 12px;color:var(--profile-ink)}
+.qy-profile-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,175px),1fr));gap:12px;margin:4px 0 18px}
+.qy-profile-kpi{border-radius:12px;padding:16px 18px;border:1px solid #dbe8ff;background:linear-gradient(120deg,#edf5ff,#f9fbff);min-width:0}
+.qy-profile-kpi span{display:block;font-size:.86rem;color:var(--profile-muted)}
+.qy-profile-kpi strong{display:block;margin-top:6px;font-size:clamp(1.4rem,4vw,2.05rem);line-height:1.22;letter-spacing:-.035em;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.qy-profile-insights{background:#f4f8fe;border-left:3px solid var(--profile-blue);border-radius:3px 10px 10px 3px;padding:13px 16px;margin:0 0 20px}
+.qy-profile-insights h3{margin:0 0 8px;font-size:1rem}.qy-profile-insights ul{display:flex;flex-wrap:wrap;gap:6px 20px;padding:0;margin:0;list-style:none;font-size:.9rem}
+.qy-profile-charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));align-items:start;gap:14px}
+.qy-profile-report .qy-profile-chart{border:1px solid #e0e9f5;border-radius:12px;background:#fff;padding:15px;min-width:0;margin:0;box-shadow:none}
+.qy-profile-chart h4{font-size:1rem;margin:0 0 11px;overflow-wrap:anywhere}
+.qy-profile-row{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:10px;align-items:baseline;margin:0 0 7px;line-height:1.35;font-size:.84rem;color:#304660}
+.qy-profile-row span{min-width:0;overflow-wrap:anywhere}.qy-profile-row strong{font-variant-numeric:tabular-nums;color:var(--profile-ink)}
+.qy-profile-row meter{grid-column:1/-1;display:block;width:100%;height:8px;border:0;border-radius:4px;background:#edf3fc;margin:3px 0 0}
+.qy-profile-row meter::-webkit-meter-bar{background:#edf3fc;border:0;border-radius:4px}
+.qy-profile-row meter::-webkit-meter-optimum-value{background:#4085f4;border-radius:4px}
+.qy-profile-row meter::-moz-meter-bar{background:#4085f4;border-radius:4px}
+.qy-profile-chart details{background:none;border:0;margin:5px 0 0;padding:0}
+.qy-profile-chart summary,.qy-profile-location summary{cursor:pointer;color:#145fc9;font-size:.85rem;font-weight:600;padding:8px 0;overflow-wrap:anywhere}
+.qy-profile-location{padding:4px 12px 12px;margin:10px 0 0;border:1px solid #e0e9f5;border-radius:8px}
+.qy-profile-note{color:var(--profile-muted);line-height:1.65;font-size:.85rem;margin:12px 0 0}
+.qy-profile-group{font-size:.95rem;margin:17px 0 9px;color:#244e83}.qy-profile-chart h4{font-size:.95rem}
+.qy-profile-overview{margin-top:13px}.qy-profile-overview .qy-profile-insights:last-child{margin-bottom:0}
+.qy-profile-report .qy-profile-group{margin:22px 0 12px;font-size:1.08rem;color:#244e83}
+.qy-profile-group+.qy-profile-note{margin:-4px 0 12px}
+.profile-scope-dimensions{margin-top:16px;padding:10px 13px;border:1px solid #dbe8fb;border-radius:8px;background:#f6faff}
+.profile-scope-dimensions:first-child{margin-top:0}.profile-scope-dimensions summary{font-size:.92rem;color:#145fc9}
+.profile-scope-dimensions details[open] summary{margin-bottom:10px}
+.profile-scope-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:8px 12px}
+.profile-scope-group{display:grid;gap:3px;padding:8px 10px;background:white;border:1px solid #e1ebf8;border-radius:6px;font-size:.88rem}
+.profile-scope-group strong{color:#244e83}.profile-scope-group span{color:#304660}
+.qy-profile-ring-layout{display:grid;grid-template-columns:74px minmax(0,1fr);gap:12px;align-items:center}
+.qy-profile-ring{width:72px;height:72px;border-radius:50%;background:conic-gradient(#146bff 0 var(--qy-profile-share),#74b8ff var(--qy-profile-share) 100%);display:grid;place-items:center}
+.qy-profile-ring:after{content:"";width:44px;height:44px;border-radius:50%;background:#fff}
+.qy-profile-ring-key .qy-profile-row:first-child meter::-webkit-meter-optimum-value{background:#146bff}.qy-profile-ring-key .qy-profile-row:nth-child(2) meter::-webkit-meter-optimum-value{background:#74b8ff}
+.qy-profile-ring-key .qy-profile-row:first-child meter::-moz-meter-bar{background:#146bff}.qy-profile-ring-key .qy-profile-row:nth-child(2) meter::-moz-meter-bar{background:#74b8ff}
