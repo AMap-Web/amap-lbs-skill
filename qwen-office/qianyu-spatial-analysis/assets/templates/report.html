@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+@@MAP_CSP@@
+<title>@@TITLE@@｜高德开放平台 · 高德千舆</title>
+<style>
+:root{color-scheme:light;--bg:#f5f9ff;--ink:#18283b;--muted:#526784;--line:#dce5f1;--blue:#1677ff}*{box-sizing:border-box}body{margin:0;font:14px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink)}main{max-width:1120px;margin:auto;padding:36px 28px}h2{font-size:18px;margin:0 0 16px}.paper{background:#fff;border:1px solid var(--line);border-radius:12px;padding:23px;margin-bottom:21px}.muted{color:var(--muted)}.small{font-size:12px}.params{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:17px 24px;margin:0}.params dt{font-size:11px;color:var(--muted)}.params dd{margin:3px 0 0;font-size:13px;overflow-wrap:anywhere}.caption{display:flex;justify-content:space-between;gap:15px;align-items:center;margin-bottom:10px}.caption h2{margin:0}.tag{background:#eaf3ff;color:var(--blue);border-radius:5px;padding:3px 9px;font-size:11px}#offline-map svg{display:block;width:100%;max-height:550px;background:#f0f5fb;border:1px solid var(--line);border-radius:8px}.boundary{fill:#1677ff35;stroke:#1677ff;stroke-width:1.8;stroke-linejoin:round}.line{fill:none;stroke:#1677ff;stroke-width:2}.poi{fill:#1677ff;stroke:#fff;stroke-width:1}.center{fill:#d27438;stroke:#fff;stroke-width:2}.legend{display:flex;gap:20px;font-size:11px;color:var(--muted);margin-top:12px}.legend span:before{content:"";display:inline-block;width:8px;height:8px;margin-right:6px;background:var(--blue);border-radius:50%}.legend .origin:before{background:#d27438}.empty{padding:60px 12px;text-align:center;color:var(--muted)}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:12px;text-align:left}th,td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top;max-width:660px;overflow-wrap:anywhere}th{color:var(--muted);font-weight:500;background:#f0f5fb}details summary{cursor:pointer;font-size:15px;font-weight:600}details[open] summary{margin-bottom:17px}.online-map{height:440px;border:1px solid var(--line);border-radius:8px;margin-bottom:16px}.hidden{display:none}@media(max-width:600px){main{padding:24px 15px}.paper{padding:18px}.caption{align-items:flex-start}.params{grid-template-columns:1fr 1fr}.online-map{height:340px}}@media print{body{background:#fff}main{padding:0;max-width:none}.paper{break-inside:avoid}.online-map{display:none}#offline-map svg{max-height:410px}details>div{display:block}}
+.local-map-notice{margin:-2px 0 21px;padding:12px 16px;background:#fff4dd;border:1px solid #ead09a;border-radius:8px;color:#69450b;font-weight:600}
+.summary{border-left:3px solid var(--blue);background:#f9fbff}.summary h2,.evidence h2{margin-bottom:4px}.summary p,.evidence p{margin:0}.evidence-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:10px;margin-top:12px}.evidence-grid>div{padding:9px 12px;background:#f5f9ff;border:1px solid var(--line);border-radius:7px}.evidence-grid h3{margin:0;font-size:13px}.evidence-grid ul{margin:4px 0 0;padding-left:17px;overflow-wrap:anywhere}.files{padding:0;list-style:none;margin:0}.files li{display:flex;flex-wrap:wrap;gap:6px 14px;padding:6px 0}.files a{color:#115bc3;font-weight:600}.files span{color:var(--muted)}
+.dashboard-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px}.dashboard-card{border:1px solid var(--line);border-radius:11px;padding:14px;background:#f8fbff}.dashboard-card h3{font-size:14px;margin:0 0 7px}.dashboard-card strong{font-size:23px;color:#125bb7}.dashboard-table{overflow:auto}.dashboard-table table{width:100%;border-collapse:collapse}.dashboard-table th,.dashboard-table td{padding:7px 9px;border-bottom:1px solid var(--line);text-align:left}.dashboard-table th{color:var(--muted);background:#f5f9ff}.dashboard-note{color:var(--muted);font-size:12px}.dashboard-bars{display:grid;gap:7px}.dashboard-bars meter{width:100%;height:10px;accent-color:#1677ff}
+.heat-scale{margin:7px 0 10px;color:var(--ink);font-size:12px}.heat-bands{display:flex;flex-wrap:wrap;gap:5px 14px;list-style:none;padding:0;margin:5px 0 0}.heat-bands li{display:flex;align-items:center;gap:6px;white-space:nowrap}.heat-bands i{display:inline-block;width:20px;height:9px;border-radius:3px}.legend:empty{display:none}
+.road-map .caption{margin-bottom:14px}.road-map .heat-scale{display:flex;align-items:center;flex-wrap:wrap;gap:5px 17px;margin:0;padding:9px 13px;background:#f4f7fc;border-radius:7px;color:#20334c}.road-map .heat-bands{margin:0;gap:5px 13px;font-variant-numeric:tabular-nums}.road-map .heat-bands i{height:4px;border-radius:3px;width:16px}.road-map-reading{margin:6px 0 10px}.road-map .online-map{height:clamp(355px,53vw,520px);margin-bottom:0}.road-map .leaflet-tile-pane{filter:saturate(.28) brightness(1.025)}.road-map #map-status{margin:6px 0 0;font-size:11px}
+</style>
+<style>@@SHELL_CSS@@</style>
+</head>
+<body class="qianyu-report">
+@@SHELL_MASTHEAD@@
+<main class="qianyu-report-container">
+@@SHELL_INTRO@@
+@@MAP_NOTICE@@
+<section class="paper summary" aria-label="结果摘要"><h2>结果摘要</h2>@@SUMMARY@@</section>
+<section class="paper" aria-label="分析口径"><h2>分析口径</h2>@@METADATA@@</section>
+<!-- MAP START -->
+<section class="paper@@MAP_CLASS@@" aria-label="@@MAP_TITLE@@">
+<div class="caption"><h2>@@MAP_TITLE@@</h2><span class="tag">@@MAP_COUNT@@</span></div>
+@@MAP_STATUS_ABOVE@@
+@@MAP_TOP_LEGEND@@
+@@MAP_CONTROLS@@
+<div id="online-map" class="online-map hidden" aria-label="在线地图"></div>
+@@MAP_PROVIDER@@
+<div id="offline-map">@@OFFLINE_SVG@@</div>
+@@HEAT_LEGEND@@
+<div class="legend">@@MAP_LEGEND@@</div>
+@@MAP_STATUS_BELOW@@
+</section>
+<!-- MAP END -->
+@@DASHBOARD@@
+<!-- PREVIEW START -->
+<details class="paper" open><summary>结果预览</summary>@@DATA_PREVIEW@@<p class="small muted">预览最多展示每组 30 项；完整数据见原始结果或交付文件。未提供的值不会转成零。</p></details>
+<!-- PREVIEW END -->
+<section class="paper evidence" aria-label="结果解读"><h2>结果解读</h2><p>@@GUIDANCE@@</p>@@EVIDENCE@@</section>
+@@ATTACHMENTS@@
+@@SHELL_FOOTER@@
+</main>
+<script type="application/json" id="map-data">@@MAP_DATA@@</script>
+@@MAP_SCRIPT@@
+</body></html>
